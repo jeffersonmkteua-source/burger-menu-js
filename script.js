@@ -12,9 +12,9 @@ function showProducts(productsArray) {
   productsArray.forEach(product => {
     myLi += `
       <li>
-        <img src="${product.src}" />
+       <img src="${product.src}" alt="${product.name}" />
         <p>${product.name}</p>
-        <p class="price">R$ ${product.price.toFixed(2)}</p>
+        <p class="item-price">R$ ${product.price.toFixed(2)}</p>
       </li>
     `
   })
@@ -46,7 +46,7 @@ sumButton.addEventListener('click', () => {
   list.innerHTML = `
     <li class="total">
       <p>Valor total dos lanches</p>
-      <p class="price">R$ ${totalValue.toFixed(2)}</p>
+     <p class="item-price">R$ ${totalValue.toFixed(2)}</p>
     </li>
   `
 })
